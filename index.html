@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Assignment</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+/* BBC HEADER */
+
+.navbar {
+  background-color: #000;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  margin-top: 10px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.bbc-box {
+  background-color: white;
+  color: black;
+  padding: 5px 8px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.sign_in {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  font-size: 14px;
+  gap: 5px;
+}
+
+.nav_links {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  margin-left: 40px;
+}
+
+.nav_links li {
+  margin-right: 20px;
+}
+
+.nav_links li a {
+  font-size: 14px;
+}
+
+.search {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+}
+
+.search input {
+  width: 150px;
+  background-color: transparent;
+  color: white;
+}
+
+.search input ::placeholder {
+  color: #aaa;
+}
+
+.search button {
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+/* CNN HEADER */
+
+.navbar2 {
+  background-color: #000;
+  display: flex;
+  width: 80%;
+  height: 40px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+  padding: 12px  12px;
+  margin-top: 10px;
+}
+
+.logo2 {
+  display: flex;
+  align-items: center;
+  background-color: red;
+}
+
+.cnn_box {
+  font-size: 18px;
+  font-weight: bold;
+  background-color: transparent;
+}
+
+.nav_links2 {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  margin-left: 40px;
+  justify-content: space-around;
+}
+
+.nav_links2 li {
+  padding-left: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.list2 {
+  display: flex;
+  margin-left: 450px;
+  padding: 10px 20px;
+  justify-content: space-around;
+}
+
+.list2 li {
+  padding: 5px;
+}
+
+.search2 {
+  display: flex;
+  list-style-type: none;
+  padding: 10px 10px;
+  margin: 10px;
+  position: relative;
+  bottom: 20px;
+  right: 50px;
+}
+
+.search2 li{
+    padding-left:10px ;
+    padding-right: 10px;
+}
+
+/* linkedin HEADER */
+
+.linkedin_container{
+  width: 80%;
+  height: 50px;
+  display: flex;
+  margin: 0 auto;
+  box-shadow: 5px 5px 5px black;
+  align-items: baseline;
+}
+.image{
+  width: 50px;
+}
+.lists{
+  display: flex;
+  gap: 50px;
+  position: relative;
+  left: 150px;
+}
+
+.image img{
+  padding: 5px;
+}
+.searchbar{
+  padding-top: 12px;
+  padding-left: 15px;
+}
+
+/* instagram HEADER */
+
+.insta_container{
+  width: 80%;
+  height: 80px;
+  background-color: white;
+  box-shadow: 5px 5px 8px black;
+  margin: 10px auto;
+  display: flex;
+  align-items: baseline;
+}
+.insta_img{
+  width: 40%;
+  padding: 5px;
+}
+.searchbar{
+  width: 35%;
+}
+
+.icons_list{
+  width: 25%;
+}
+ul{
+  display: flex;
+  flex-direction: row;
+  gap: 45px;
+  padding: 15px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Common avatar style */
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+/* ===== YOUTUBE HEADER ===== */
+.yt-header {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    align-items: center;
+}
+.left img{
+  width: 60px;
+}
+.yt-header .left, .center, .right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.yt-header input {
+    padding: 6px 10px;
+    width: 300px;
+}
+
+/* ===== Facebook HEADER ===== */
+.fb-header {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #f0f2f5;
+    align-items: center;
+}
+.fb-header .center i {
+    font-size: 22px;
+    padding: 10px 20px;
+}
+.fb-header .center .active {
+    border-bottom: 3px solid #1877f2;
+    color: #1877f2;
+}
+
+/* ===== Gmail HEADER ===== */
+.gmail-header {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #f1f3f4;
+    align-items: center;
+}
+.gmail-header input {
+    padding: 8px 15px;
+    width: 350px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+}
+
+/* ===== Bootstrap HEADER ===== */
+.bs-header {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #6f42c1;
+    color: white;
+    align-items: center;
+}
+.bs-header nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+.bs-header .download-btn {
+    background: #ffdd57;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+.bs-header .logo {
+    background: white;
+    color: #6f42c1;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+.bs-header .left {
+    display: flex;
+    align-items: center;
+}
+.bs-header .right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <div class="bbc-box">B</div>
+            <div class="bbc-box">B</div>
+            <div class="bbc-box">C</div>
+        </div>
+        <div class="sign_in">
+            <i><i class="fa-solid fa-user"></i></i>
+            <span>Sign in</span>
+        </div>
+        <ul class="nav_links">
+            <li><a href="#"></a>News</li>
+            <li><a href="#"></a>Sports</li>
+            <li><a href="#"></a>Reel</li>
+            <li><a href="#"></a>Worklife</li>
+            <li><a href="#"></a>Travel</li>
+            <li><a href="#"></a>Future</li>
+            <li><a href="#"></a>More</li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="search">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+    </div>
+    <hr>
+    <div class="navbar2">
+        <div class="logo2">
+            <div class="cnn-box">C</div>
+            <div class="cnn-box">N</div>
+            <div class="cnn-box">N</div>
+        </div>
+        <ul class="nav_links2">
+            <li><a href="#"></a>World</li>
+            <li><a href="#"></a>US Politics</li>
+            <li><a href="#"></a>Business</li>
+            <li><a href="#"></a>Health</li>
+            <li><a href="#"></a>Entertainment</li>
+            <li><a href="#"></a>Style</li>
+            <li><a href="#"></a>Travel</li>
+            <li><a href="#"></a>Sports</li>
+            <li><a href="#"></a>Videos</li>
+        </ul>
+        <div class="list2">
+            <ul class="search2">
+                <li>Edition<i class="fa-solid fa-angle-down"></i></li>
+                <li><button><i class="fa-solid fa-magnifying-glass"></i></button></li>
+                <li><i class="fa-solid fa-user"></i></li>
+                <li><i class="fa-solid fa-bars"></i></li>
+            </ul>
+        </div>
+    </div>
+    <hr>
+    <div class="linkedin_container">
+        <div class="image">
+            <!-- <img src="/linkedin.png"  alt="image"> -->
+        </div>
+        <div class="searchbar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="search">
+        </div>
+            <ul class="lists">
+                <li><i class="fa-solid fa-house"></i></li>
+                <li><i class="fa-solid fa-person"></i></li>
+                <li><i class="fa-solid fa-bag-shopping"></i></li>
+                <li><i class="fa-solid fa-message"></i></li>
+                <li><i class="fa-solid fa-bell"></i></li>
+                <li><i class="fa-solid fa-address-card"></i></li>
+                <li><i class="fa-solid fa-bars"></i></li>
+                <li><i class="fa-brands fa-square-youtube"></i></li>
+            </ul>
+    </div>
+    <hr>
+    <div class="insta_container">
+        <div class="insta_img">
+            <img src="/instagram img.png" height="50px" alt="">
+        </div>
+        <div class="searchbar">
+            <input type="text" placeholder="search">
+        </div>
+        <!-- <div class="icons_list"> -->
+            <ul>
+            <li><i class="fa-solid fa-house"></i></i></li>
+            <li><i class="fa-solid fa-message"></i></i></li>
+            <li><i class="fa-solid fa-heart"></i></li>
+            <li><i class="fa-solid fa-compass"></i></li>
+            <li><i class="fa-regular fa-address-card"></i></li>
+        </div>
+        
+    <!-- YOUTUBE HEADER -->
+    <header class="yt-header">
+        <div class="left">
+            <i class="fas fa-bars"></i>
+            <img src="/youtube.png" class="yt-logo">
+        </div>
+        <div class="center">
+            <input type="text" placeholder="Search">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="right">
+            <i class="fas fa-video"></i>
+            <i class="fas fa-th"></i>
+            <i class="fas fa-bell"></i>
+            <img src="https://i.pravatar.cc/30" class="avatar">
+        </div>
+    </header>
+
+
+    <!-- FACEBOOK HEADER -->
+    <header class="fb-header">
+        <div class="left">
+            <i class="fab fa-facebook fa-2x fb-icon"></i>
+            <i class="fas fa-search"></i>
+        </div>
+
+        <div class="center">
+            <i class="fas fa-home active"></i>
+            <i class="fas fa-tv"></i>
+            <i class="fas fa-store"></i>
+        </div>
+
+        <div class="right">
+            <i class="fas fa-plus"></i>
+            <i class="fab fa-facebook-messenger"></i>
+            <i class="fas fa-bell"></i>
+            <img src="https://i.pravatar.cc/30" class="avatar">
+        </div>
+    </header>
+
+
+    <!-- GMAIL HEADER -->
+    <header class="gmail-header">
+        <div class="left">
+            <i class="fas fa-bars"></i>
+            <img src="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_1x_r5.png" class="gmail-logo">
+        </div>
+
+        <div class="center">
+            <input type="text" placeholder="Search mail">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+
+        <div class="right">
+            <i class="fas fa-question-circle"></i>
+            <i class="fas fa-cog"></i>
+            <img src="https://i.pravatar.cc/30" class="avatar">
+        </div>
+    </header>
+
+
+    <!-- BOOTSTRAP HEADER -->
+    <header class="bs-header">
+        <div class="left">
+            <div class="logo">B</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Documentation</a>
+                <a href="#">Examples</a>
+                <a href="#">Icons</a>
+                <a href="#">Themes</a>
+                <a href="#">Expo</a>
+                <a href="#">Blog</a>
+            </nav>
+        </div>
+
+        <div class="right">
+            <a href="#">v4.5 ▾</a>
+            <i class="fab fa-github"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fas fa-moon"></i>
+            <button class="download-btn">Download</button>
+        </div>
+    </header>
+</div>
+</body>
